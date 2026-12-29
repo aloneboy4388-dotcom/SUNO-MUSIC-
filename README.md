@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="ic_qs_vibe_logo.png" width="96" alt="Vibe Music logo">
+  <img src="ic_qs_vibe_logo.png" width="96" alt="Suno Music logo">
 </p>
 
-<h1 align="center">Vibe Music</h1>
+<h1 align="center">Suno Music</h1>
 
 <p align="center">
   A free, ad-free music player for Android.<br>
